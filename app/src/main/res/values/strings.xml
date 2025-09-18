@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Bus Tracking</string>
+    <string-array name="user_types">
+        <item>Pelajar</item>
+        <item>Pekerja</item>
+        <item>Lansia</item>
+        <item>Umum</item>
+    </string-array>
+    <string name="user_type_prompt">Pilih Tipe Pengguna</string>
+    <string name="choose_halte">Pilih Halte</string>
+
+</resources>

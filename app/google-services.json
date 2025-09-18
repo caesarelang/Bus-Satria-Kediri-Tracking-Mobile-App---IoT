@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "509907235800",
+    "project_id": "bus-tracking-c9636",
+    "storage_bucket": "bus-tracking-c9636.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:509907235800:android:5fb8b017bc19485480f8ad",
+        "android_client_info": {
+          "package_name": "caesar.elang.bustracking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLh3F4BZ0YQA9LH0k0fNgwD5Q9cdwIbGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

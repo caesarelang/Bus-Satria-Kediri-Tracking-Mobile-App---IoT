@@ -1,0 +1,17 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Poinku" />
+
+    <item
+        android:id="@+id/nav_tracking"
+        android:icon="@android:drawable/ic_dialog_map"
+        android:title="Tracking" />
+
+    <item
+        android:id="@+id/nav_profil"
+        android:icon="@drawable/frag_profil"
+        android:title="Profil" />
+</menu>
